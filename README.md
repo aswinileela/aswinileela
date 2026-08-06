@@ -56,6 +56,11 @@ Modular, reproducible versions of all pipelines using [Nextflow](https://www.nex
 | [ONT_Microbiome_nf](https://github.com/aswinileela/ONT_Microbiome_nf) | Cutadapt → QIIME2 → DADA2 → taxonomy → barplot |
 | [PacBio-Sequel-IIe-Amplicon-Sequencing-Analysis_nf](https://github.com/aswinileela/PacBio-Sequel-IIe-Amplicon-Sequencing-Analysis_nf) | FastQC → Canu → minimap2 → GATK + FreeBayes |
 
+### Population Genomics
+| Repository | Description |
+|---|---|
+| [PopGen_nf](https://github.com/aswinileela/PopGen_nf) | Population-scale variant analysis: sample QC → VEP+pLoF → PCA/ADMIXTURE/FST → ROH/F_ROH → homLoF → burden tests (Regenie) → F_ROH associations |
+
 ### Variant Calling & Clinical Genomics
 | Repository | Description |
 |---|---|
