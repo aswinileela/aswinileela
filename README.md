@@ -60,6 +60,7 @@ Modular, reproducible versions of all pipelines using [Nextflow](https://www.nex
 | Repository | Description |
 |---|---|
 | [WES-GATK-Analysis_nf](https://github.com/aswinileela/WES-GATK-Analysis_nf) | BWA-MEM → MarkDuplicates → BQSR → HaplotypeCaller → GenotypeGVCFs |
+| [nf_grep](https://github.com/aswinileela/nf_grep) | Rare-variant discovery: BWA/minimap2 → Freebayes + GATK dual-track → VEP → GP.py filter (Illumina & PacBio HiFi) |
 | [GREP_nf](https://github.com/aswinileela/GREP_nf) | FreeBayes → VEP annotation + optional Hifiasm trio assembly |
 | [Variant-Calling-with-Sniffles_nf](https://github.com/aswinileela/Variant-Calling-with-Sniffles_nf) | Flye → Racon → minimap2 → Sniffles structural variants |
 | [GATK-Mutect2_nf](https://github.com/aswinileela/GATK-Mutect2_nf) | MarkDuplicates → Mutect2 → FilterMutectCalls (tumour/normal) |
