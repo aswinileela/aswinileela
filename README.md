@@ -4,6 +4,8 @@
 
 I develop and maintain bioinformatics pipelines for whole-genome assembly, metagenomics, and clinical genomics using Oxford Nanopore and PacBio HiFi sequencing technologies.
 
+📧 aswinileela7@gmail.com
+
 ---
 
 ## Research Areas
