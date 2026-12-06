@@ -36,72 +36,72 @@ Modular, reproducible pipelines using [Nextflow](https://www.nextflow.io/) with 
 ### Genome Assembly & QC
 | Repository | Description | DOI |
 |---|---|---|
-| [genome-assembly-nf](https://github.com/aswinileela/genome-assembly-nf) | Long-read genome assembly and annotation (ONT/PacBio HiFi/Illumina) | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [assembly-qc-nf](https://github.com/aswinileela/assembly-qc-nf) | Assembly QC: QUAST, BUSCO, Merqury k-mer QV, coverage analysis | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [genome-annotation-nf](https://github.com/aswinileela/genome-annotation-nf) | Genome annotation: Augustus, BRAKER3, Liftoff, EvidenceModeler, InterProScan | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [hic-scaffolding-nf](https://github.com/aswinileela/hic-scaffolding-nf) | Hi-C scaffolding with YaHS, Pairtools, and Juicer contact maps | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [haplotype-phasing-nf](https://github.com/aswinileela/haplotype-phasing-nf) | Haplotype phasing with WhatsHap and HapCUT2 | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [repeatome-nf](https://github.com/aswinileela/repeatome-nf) | Repeat annotation: RepeatModeler2, EDTA, RepeatMasker, TE landscapes | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [synteny-nf](https://github.com/aswinileela/synteny-nf) | Genome synteny analysis with SyRI, plotsr, and GENESPACE | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
+| [genome-assembly-nf](https://github.com/aswinileela/genome-assembly-nf) | Long-read genome assembly and annotation (ONT/PacBio HiFi/Illumina) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908809.svg)](https://doi.org/10.5281/zenodo.24908809) |
+| [assembly-qc-nf](https://github.com/aswinileela/assembly-qc-nf) | Assembly QC: QUAST, BUSCO, Merqury k-mer QV, coverage analysis | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908897.svg)](https://doi.org/10.5281/zenodo.24908897) |
+| [genome-annotation-nf](https://github.com/aswinileela/genome-annotation-nf) | Genome annotation: Augustus, BRAKER3, Liftoff, EvidenceModeler, InterProScan | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908879.svg)](https://doi.org/10.5281/zenodo.24908879) |
+| [hic-scaffolding-nf](https://github.com/aswinileela/hic-scaffolding-nf) | Hi-C scaffolding with YaHS, Pairtools, and Juicer contact maps | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908871.svg)](https://doi.org/10.5281/zenodo.24908871) |
+| [haplotype-phasing-nf](https://github.com/aswinileela/haplotype-phasing-nf) | Haplotype phasing with WhatsHap and HapCUT2 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908891.svg)](https://doi.org/10.5281/zenodo.24908891) |
+| [repeatome-nf](https://github.com/aswinileela/repeatome-nf) | Repeat annotation: RepeatModeler2, EDTA, RepeatMasker, TE landscapes | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908903.svg)](https://doi.org/10.5281/zenodo.24908903) |
+| [synteny-nf](https://github.com/aswinileela/synteny-nf) | Genome synteny analysis with SyRI, plotsr, and GENESPACE | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908901.svg)](https://doi.org/10.5281/zenodo.24908901) |
 
 ### Metagenomics & Microbiome
 | Repository | Description | DOI |
 |---|---|---|
-| [metagenome-shotgun-nf](https://github.com/aswinileela/metagenome-shotgun-nf) | Whole metagenome shotgun profiling and MAG recovery | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [metaphlan-humann3-nf](https://github.com/aswinileela/metaphlan-humann3-nf) | Functional metagenomics with MetaPhlAn4 and HUMAnN3 | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [amr-profiling-nf](https://github.com/aswinileela/amr-profiling-nf) | AMR gene detection: AMRFinderPlus, RGI/CARD, ResFinder | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [breast-microbiome-nf](https://github.com/aswinileela/breast-microbiome-nf) | Breast cancer microbiome with decontam, ML classifiers | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
+| [metagenome-shotgun-nf](https://github.com/aswinileela/metagenome-shotgun-nf) | Whole metagenome shotgun profiling and MAG recovery | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908831.svg)](https://doi.org/10.5281/zenodo.24908831) |
+| [metaphlan-humann3-nf](https://github.com/aswinileela/metaphlan-humann3-nf) | Functional metagenomics with MetaPhlAn4 and HUMAnN3 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908841.svg)](https://doi.org/10.5281/zenodo.24908841) |
+| [amr-profiling-nf](https://github.com/aswinileela/amr-profiling-nf) | AMR gene detection: AMRFinderPlus, RGI/CARD, ResFinder | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908844.svg)](https://doi.org/10.5281/zenodo.24908844) |
+| [breast-microbiome-nf](https://github.com/aswinileela/breast-microbiome-nf) | Breast cancer microbiome with decontam, ML classifiers | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908864.svg)](https://doi.org/10.5281/zenodo.24908864) |
 
 ### 16S / Amplicon
 | Repository | Description | DOI |
 |---|---|---|
-| [16s-qiime2-nf](https://github.com/aswinileela/16s-qiime2-nf) | 16S rRNA amplicon analysis with QIIME2 and DADA2 | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [cancer-microbiome-qiime2-nf](https://github.com/aswinileela/cancer-microbiome-qiime2-nf) | Tumor-associated microbiome amplicon analysis with QIIME2 | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [edna-metabarcoding-nf](https://github.com/aswinileela/edna-metabarcoding-nf) | eDNA metabarcoding: DADA2, BLASTn taxonomy, vegan diversity | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
+| [16s-qiime2-nf](https://github.com/aswinileela/16s-qiime2-nf) | 16S rRNA amplicon analysis with QIIME2 and DADA2 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908813.svg)](https://doi.org/10.5281/zenodo.24908813) |
+| [cancer-microbiome-qiime2-nf](https://github.com/aswinileela/cancer-microbiome-qiime2-nf) | Tumor-associated microbiome amplicon analysis with QIIME2 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908860.svg)](https://doi.org/10.5281/zenodo.24908860) |
+| [edna-metabarcoding-nf](https://github.com/aswinileela/edna-metabarcoding-nf) | eDNA metabarcoding: DADA2, BLASTn taxonomy, vegan diversity | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908885.svg)](https://doi.org/10.5281/zenodo.24908885) |
 
 ### Transcriptomics
 | Repository | Description | DOI |
 |---|---|---|
-| [rnaseq-nf](https://github.com/aswinileela/rnaseq-nf) | Bulk RNA-seq differential expression with DESeq2 and pathway enrichment | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [scrna-10x-nf](https://github.com/aswinileela/scrna-10x-nf) | 10x scRNA-seq: CellRanger, SoupX, DoubletFinder, Seurat, Harmony | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [isoseq-nf](https://github.com/aswinileela/isoseq-nf) | PacBio Iso-Seq full-length transcriptome with SQANTI3 QC | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [diff-splicing-nf](https://github.com/aswinileela/diff-splicing-nf) | Differential alternative splicing with rMATS and SUPPA2 | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [spatial-transcriptomics-nf](https://github.com/aswinileela/spatial-transcriptomics-nf) | 10x Visium spatial transcriptomics with Space Ranger and Squidpy | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
+| [rnaseq-nf](https://github.com/aswinileela/rnaseq-nf) | Bulk RNA-seq differential expression with DESeq2 and pathway enrichment | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908817.svg)](https://doi.org/10.5281/zenodo.24908817) |
+| [scrna-10x-nf](https://github.com/aswinileela/scrna-10x-nf) | 10x scRNA-seq: CellRanger, SoupX, DoubletFinder, Seurat, Harmony | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908829.svg)](https://doi.org/10.5281/zenodo.24908829) |
+| [isoseq-nf](https://github.com/aswinileela/isoseq-nf) | PacBio Iso-Seq full-length transcriptome with SQANTI3 QC | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908839.svg)](https://doi.org/10.5281/zenodo.24908839) |
+| [diff-splicing-nf](https://github.com/aswinileela/diff-splicing-nf) | Differential alternative splicing with rMATS and SUPPA2 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908906.svg)](https://doi.org/10.5281/zenodo.24908906) |
+| [spatial-transcriptomics-nf](https://github.com/aswinileela/spatial-transcriptomics-nf) | 10x Visium spatial transcriptomics with Space Ranger and Squidpy | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908908.svg)](https://doi.org/10.5281/zenodo.24908908) |
 
 ### Epigenomics
 | Repository | Description | DOI |
 |---|---|---|
-| [chipseq-nf](https://github.com/aswinileela/chipseq-nf) | ChIP-seq peak calling with MACS3 and DiffBind | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [methylation-nf](https://github.com/aswinileela/methylation-nf) | ONT DNA methylation analysis with modkit and DSS | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
+| [chipseq-nf](https://github.com/aswinileela/chipseq-nf) | ChIP-seq peak calling with MACS3 and DiffBind | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908912.svg)](https://doi.org/10.5281/zenodo.24908912) |
+| [methylation-nf](https://github.com/aswinileela/methylation-nf) | ONT DNA methylation analysis with modkit and DSS | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908893.svg)](https://doi.org/10.5281/zenodo.24908893) |
 
 ### Variant Calling & Clinical Genomics
 | Repository | Description | DOI |
 |---|---|---|
-| [wes-gatk4-nf](https://github.com/aswinileela/wes-gatk4-nf) | Whole exome/genome variant calling with GATK4 best practices | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [variant-disease-nf](https://github.com/aswinileela/variant-disease-nf) | Clinical variant annotation with ACMG classification | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [sv-discovery-nf](https://github.com/aswinileela/sv-discovery-nf) | Multi-caller SV discovery: Sniffles2, Manta, DELLY, SURVIVOR | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [cardiometabolic-wgs-nf](https://github.com/aswinileela/cardiometabolic-wgs-nf) | Cardiometabolic WGS with ACMG gene panel filtering | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
+| [wes-gatk4-nf](https://github.com/aswinileela/wes-gatk4-nf) | Whole exome/genome variant calling with GATK4 best practices | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908823.svg)](https://doi.org/10.5281/zenodo.24908823) |
+| [variant-disease-nf](https://github.com/aswinileela/variant-disease-nf) | Clinical variant annotation with ACMG classification | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908858.svg)](https://doi.org/10.5281/zenodo.24908858) |
+| [sv-discovery-nf](https://github.com/aswinileela/sv-discovery-nf) | Multi-caller SV discovery: Sniffles2, Manta, DELLY, SURVIVOR | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908875.svg)](https://doi.org/10.5281/zenodo.24908875) |
+| [cardiometabolic-wgs-nf](https://github.com/aswinileela/cardiometabolic-wgs-nf) | Cardiometabolic WGS with ACMG gene panel filtering | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908867.svg)](https://doi.org/10.5281/zenodo.24908867) |
 
 ### Cancer Genomics
 | Repository | Description | DOI |
 |---|---|---|
-| [cancer-somatic-nf](https://github.com/aswinileela/cancer-somatic-nf) | Tumor-normal somatic calling: Mutect2, Strelka2, Manta, CNVkit, SigProfiler | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [scrna-cancer-nf](https://github.com/aswinileela/scrna-cancer-nf) | Cancer scRNA-seq: InferCNV, SCENIC, CellChat, Monocle3 | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [somatic-svcnv-nf](https://github.com/aswinileela/somatic-svcnv-nf) | Somatic SV/CNV: Manta, DELLY, CNVkit, FACETS, SURVIVOR | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [tumour-evolution-nf](https://github.com/aswinileela/tumour-evolution-nf) | Tumour clonal evolution with PyClone-VI and PhyloWGS | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
+| [cancer-somatic-nf](https://github.com/aswinileela/cancer-somatic-nf) | Tumor-normal somatic calling: Mutect2, Strelka2, Manta, CNVkit, SigProfiler | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908848.svg)](https://doi.org/10.5281/zenodo.24908848) |
+| [scrna-cancer-nf](https://github.com/aswinileela/scrna-cancer-nf) | Cancer scRNA-seq: InferCNV, SCENIC, CellChat, Monocle3 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908850.svg)](https://doi.org/10.5281/zenodo.24908850) |
+| [somatic-svcnv-nf](https://github.com/aswinileela/somatic-svcnv-nf) | Somatic SV/CNV: Manta, DELLY, CNVkit, FACETS, SURVIVOR | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908914.svg)](https://doi.org/10.5281/zenodo.24908914) |
+| [tumour-evolution-nf](https://github.com/aswinileela/tumour-evolution-nf) | Tumour clonal evolution with PyClone-VI and PhyloWGS | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908916.svg)](https://doi.org/10.5281/zenodo.24908916) |
 
 ### Population Genomics & Phylogenomics
 | Repository | Description | DOI |
 |---|---|---|
-| [popgen-nf](https://github.com/aswinileela/popgen-nf) | Population genomics: ADMIXTURE, PCA, PSMC, selection scans | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [phylogenomics-nf](https://github.com/aswinileela/phylogenomics-nf) | Multi-species phylogenomics: OrthoFinder, ASTRAL-III, MCMCTree | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [pangenome-nf](https://github.com/aswinileela/pangenome-nf) | Bacterial pangenome analysis with Panaroo and core-genome phylogeny | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
+| [popgen-nf](https://github.com/aswinileela/popgen-nf) | Population genomics: ADMIXTURE, PCA, PSMC, selection scans | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908852.svg)](https://doi.org/10.5281/zenodo.24908852) |
+| [phylogenomics-nf](https://github.com/aswinileela/phylogenomics-nf) | Multi-species phylogenomics: OrthoFinder, ASTRAL-III, MCMCTree | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908856.svg)](https://doi.org/10.5281/zenodo.24908856) |
+| [pangenome-nf](https://github.com/aswinileela/pangenome-nf) | Bacterial pangenome analysis with Panaroo and core-genome phylogeny | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908835.svg)](https://doi.org/10.5281/zenodo.24908835) |
 
 ### Microbial & Bacterial Genomics
 | Repository | Description | DOI |
 |---|---|---|
-| [bacterial-wgs-nf](https://github.com/aswinileela/bacterial-wgs-nf) | Bacterial WGS: SPAdes, Prokka, MLST, Snippy, IQ-TREE2 | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
-| [viral-genomics-nf](https://github.com/aswinileela/viral-genomics-nf) | Viral genome assembly, lineage assignment, and phylogenetics | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
+| [bacterial-wgs-nf](https://github.com/aswinileela/bacterial-wgs-nf) | Bacterial WGS: SPAdes, Prokka, MLST, Snippy, IQ-TREE2 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908821.svg)](https://doi.org/10.5281/zenodo.24908821) |
+| [viral-genomics-nf](https://github.com/aswinileela/viral-genomics-nf) | Viral genome assembly, lineage assignment, and phylogenetics | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908862.svg)](https://doi.org/10.5281/zenodo.24908862) |
 
 ---
 
@@ -150,7 +150,7 @@ Earlier Nextflow conversions of individual analysis pipelines.
 ### Population Genomics
 | Repository | Description | DOI |
 |---|---|---|
-| [PopGen_nf](https://github.com/aswinileela/PopGen_nf) | Population-scale variant analysis: PCA/ADMIXTURE/FST → ROH → burden tests | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
+| [PopGen_nf](https://github.com/aswinileela/PopGen_nf) | Population-scale variant analysis: PCA/ADMIXTURE/FST → ROH → burden tests | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21817078.svg)](https://doi.org/10.5281/zenodo.21817078) |
 
 ### Other
 | Repository | Description | DOI |
@@ -198,7 +198,7 @@ Earlier Nextflow conversions of individual analysis pipelines.
 ### Variant Calling & Clinical Genomics
 | Repository | Description | DOI |
 |---|---|---|
-| [WES-GATK-Analysis](https://github.com/aswinileela/WES-GATK-Analysis) | Snakemake WES pipeline: GATK HaplotypeCaller + joint genotyping | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
+| [WES-GATK-Analysis](https://github.com/aswinileela/WES-GATK-Analysis) | Snakemake WES pipeline: GATK HaplotypeCaller + joint genotyping | — |
 | [GREP](https://github.com/aswinileela/GREP) | WGS pipeline: BWA, FreeBayes, VEP annotation, trio assembly | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21024402.svg)](https://doi.org/10.5281/zenodo.21024402) |
 | [Variant-Calling-with-Sniffles](https://github.com/aswinileela/Variant-Calling-with-Sniffles) | ONT structural variant calling with Sniffles2 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21024505.svg)](https://doi.org/10.5281/zenodo.21024505) |
 | [GATK-Mutect2](https://github.com/aswinileela/GATK-Mutect2) | Somatic variant calling for cancer genomics | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21024394.svg)](https://doi.org/10.5281/zenodo.21024394) |
@@ -218,7 +218,7 @@ Earlier Nextflow conversions of individual analysis pipelines.
 
 | Repository | Description | DOI |
 |---|---|---|
-| [edna-metabarcoding-workshop](https://github.com/aswinileela/edna-metabarcoding-workshop) | eDNA metabarcoding workshop materials | [![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/placeholder) |
+| [edna-metabarcoding-workshop](https://github.com/aswinileela/edna-metabarcoding-workshop) | eDNA metabarcoding workshop materials | — |
 | [cardioGxE](https://github.com/aswinileela/cardioGxE) | Cardiometabolic gene-environment interaction analysis | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24484677.svg)](https://doi.org/10.5281/zenodo.24484677) |
 | [yDiversity](https://github.com/aswinileela/yDiversity) | Y-chromosome diversity analysis | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24484681.svg)](https://doi.org/10.5281/zenodo.24484681) |
 | [popgenViz](https://github.com/aswinileela/popgenViz) | Population genetics visualisation toolkit | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24484679.svg)](https://doi.org/10.5281/zenodo.24484679) |
