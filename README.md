@@ -112,7 +112,8 @@ Modular, reproducible pipelines built with [Nextflow](https://www.nextflow.io/).
 
 ---
 
-## Earlier Pipeline Versions
+<details>
+<summary><h2>Earlier Pipeline Versions (v2 / v1)</h2></summary>
 
 ### Nextflow Conversions (v2.0.0)
 
@@ -178,6 +179,8 @@ Modular, reproducible pipelines built with [Nextflow](https://www.nextflow.io/).
 | [SARS-CoV-2-Analysis](https://github.com/aswinileela/SARS-CoV-2-Analysis) | Large-scale SARS-CoV-2 genome alignment (MAFFT) | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21024487-blue)](https://doi.org/10.5281/zenodo.21024487) |
 | [R-Scatter-Plots](https://github.com/aswinileela/R-Scatter-Plots) | Publication-quality scatter and box plots in R | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21024467-blue)](https://doi.org/10.5281/zenodo.21024467) |
 | [Network-Speed-Info](https://github.com/aswinileela/Network-Speed-Info) | Network speed monitoring scripts | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21024420-blue)](https://doi.org/10.5281/zenodo.21024420) |
+
+</details>
 
 ---
 
