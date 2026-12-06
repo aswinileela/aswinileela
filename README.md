@@ -6,7 +6,7 @@ I develop and maintain bioinformatics pipelines for whole-genome assembly, metag
 
 ---
 
-## Nextflow DSL2 Pipelines
+## Nextflow DSL2 Pipelines (v3.0.0)
 
 Modular, reproducible pipelines built with [Nextflow](https://www.nextflow.io/). Each supports conda/Singularity and runs on local or SLURM HPC with a single `-profile` flag.
 
@@ -112,10 +112,9 @@ Modular, reproducible pipelines built with [Nextflow](https://www.nextflow.io/).
 
 ---
 
-<details>
-<summary><strong>Earlier Pipeline Versions (v2 / v1)</strong></summary>
+## Earlier Pipeline Versions
 
-### Nextflow Conversions (v2)
+### Nextflow Conversions (v2.0.0)
 
 | Repository | Description | DOI |
 |:-----------|:------------|:---:|
@@ -150,7 +149,7 @@ Modular, reproducible pipelines built with [Nextflow](https://www.nextflow.io/).
 | [Remote-Access-with-VPN_nf](https://github.com/aswinileela/Remote-Access-with-VPN_nf) | Remote access connectivity check | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21024483-blue)](https://doi.org/10.5281/zenodo.21024483) |
 | [Batch-Install-Linux-Packages-MultiplePCs_nf](https://github.com/aswinileela/Batch-Install-Linux-Packages-MultiplePCs_nf) | Parallel SSH Linux package installation | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21024370-blue)](https://doi.org/10.5281/zenodo.21024370) |
 
-### Original Bash/Snakemake Pipelines (v1)
+### Original Bash/Snakemake Pipelines (v1.0.0)
 
 | Repository | Description | DOI |
 |:-----------|:------------|:---:|
@@ -179,8 +178,6 @@ Modular, reproducible pipelines built with [Nextflow](https://www.nextflow.io/).
 | [SARS-CoV-2-Analysis](https://github.com/aswinileela/SARS-CoV-2-Analysis) | Large-scale SARS-CoV-2 genome alignment (MAFFT) | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21024487-blue)](https://doi.org/10.5281/zenodo.21024487) |
 | [R-Scatter-Plots](https://github.com/aswinileela/R-Scatter-Plots) | Publication-quality scatter and box plots in R | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21024467-blue)](https://doi.org/10.5281/zenodo.21024467) |
 | [Network-Speed-Info](https://github.com/aswinileela/Network-Speed-Info) | Network speed monitoring scripts | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21024420-blue)](https://doi.org/10.5281/zenodo.21024420) |
-
-</details>
 
 ---
 
