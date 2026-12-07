@@ -91,6 +91,14 @@ Modular, reproducible pipelines built with [Nextflow](https://www.nextflow.io/).
 
 ---
 
+## Agent Framework
+
+| Repository | Description | DOI |
+|:-----------|:------------|:---:|
+| [bioagents](https://github.com/aswinileela/bioagents) | LLM-powered bioinformatics framework — 48 pipelines, local or HPC compute | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24909849-blue)](https://doi.org/10.5281/zenodo.24909849) |
+
+---
+
 ## End-to-End Pipelines
 
 | Repository | Description | DOI |
