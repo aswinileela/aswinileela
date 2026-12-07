@@ -91,14 +91,6 @@ Modular, reproducible pipelines built with [Nextflow](https://www.nextflow.io/).
 
 ---
 
-## Agent Framework
-
-| Repository | Description | DOI |
-|:-----------|:------------|:---:|
-| [bioagents](https://github.com/aswinileela/bioagents) | LLM-powered bioinformatics framework — 48 pipelines, local or HPC compute | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24909849-blue)](https://doi.org/10.5281/zenodo.24909849) |
-
----
-
 ## End-to-End Pipelines
 
 | Repository | Description | DOI |
@@ -116,6 +108,14 @@ Modular, reproducible pipelines built with [Nextflow](https://www.nextflow.io/).
 | [yDiversity](https://github.com/aswinileela/yDiversity) | Y-chromosome diversity analysis | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24484681-blue)](https://doi.org/10.5281/zenodo.24484681) |
 | [popgenViz](https://github.com/aswinileela/popgenViz) | Population genetics visualisation toolkit | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24484679-blue)](https://doi.org/10.5281/zenodo.24484679) |
 | [assemblyQC](https://github.com/aswinileela/assemblyQC) | Assembly quality control utilities | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24484673-blue)](https://doi.org/10.5281/zenodo.24484673) |
+
+---
+
+## Agent Framework
+
+| Repository | Description | DOI |
+|:-----------|:------------|:---:|
+| [bioagents](https://github.com/aswinileela/bioagents) | LLM-powered bioinformatics framework — 48 pipelines, local or HPC compute | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24909849-blue)](https://doi.org/10.5281/zenodo.24909849) |
 
 ---
 
