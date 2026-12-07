@@ -108,7 +108,14 @@ Modular, reproducible pipelines built with [Nextflow](https://www.nextflow.io/).
 | [yDiversity](https://github.com/aswinileela/yDiversity) | Y-chromosome diversity analysis | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24484681-blue)](https://doi.org/10.5281/zenodo.24484681) |
 | [popgenViz](https://github.com/aswinileela/popgenViz) | Population genetics visualisation toolkit | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24484679-blue)](https://doi.org/10.5281/zenodo.24484679) |
 | [assemblyQC](https://github.com/aswinileela/assemblyQC) | Assembly quality control utilities | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24484673-blue)](https://doi.org/10.5281/zenodo.24484673) |
-| [edna-metabarcoding-workshop](https://github.com/aswinileela/edna-metabarcoding-workshop) | eDNA metabarcoding workshop materials | |
+
+---
+
+## Workshop
+
+| Repository | Description |
+|:-----------|:------------|
+| [edna-metabarcoding-workshop](https://github.com/aswinileela/edna-metabarcoding-workshop) | eDNA metabarcoding workshop materials |
 
 ---
 
